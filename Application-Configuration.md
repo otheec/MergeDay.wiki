@@ -20,3 +20,15 @@ Configuration for connecting to the [Fakturoid API](https://fakturoid.docs.apiar
 
 - **UserAgent** – Identifier for your app in requests (`AppName (email@example.com)`).  
 - **BaseUrl** – API endpoint for Fakturoid (usually `https://app.fakturoid.cz/api/v3`).  
+
+---
+
+## Database Connection (ConnectionStrings)
+The `ConnectionStrings` section configures how the application connects to the SQL Server database.  
+
+### Example
+```json
+"ConnectionStrings": {
+  "MergeDayDb": "Server=localhost,1433;Initial Catalog=MergeDayDb;User ID=sa;Password=Passw0rd_Strong_123!;TrustServerCertificate=True;"
+}
+```
